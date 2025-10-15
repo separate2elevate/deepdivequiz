@@ -1,0 +1,144 @@
+/*
+    Color Palette: Sophisticated & Reflective
+    • Primary: Royal Purple (#6A1B9A)
+    • Secondary: Midnight Blue (#283593)
+    • Accent: Rose Gold (#F8BBD0)
+    • Neutral: Soft Beige (#FDF6F0)
+*/
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    
+    /* NEW BACKGROUND FLARE: Geometric Gradient Wallpaper */
+    background-color: #283593; /* Midnight Blue fallback */
+    background-image: 
+        repeating-linear-gradient(45deg, #6A1B9A 0, #6A1B9A 10px, #283593 10px, #283593 20px);
+    background-size: 100% 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.quiz-container {
+    /* Quiz container is pure white to make the content pop against the dark background */
+    background-color: #ffffff;
+    border-radius: 12px;
+    /* Strong shadow to lift it off the patterned background */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4); 
+    width: 90%;
+    max-width: 650px; 
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    /* Primary: Royal Purple */
+    color: #6A1B9A; 
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* --- Question Styling (Single Slide) --- */
+
+#quiz-area {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+}
+
+.question-block {
+    text-align: left;
+    margin-bottom: 30px;
+    padding: 20px 0;
+    animation: fadeIn 0.5s ease-out; 
+}
+
+.question-title {
+    font-size: 1.35em;
+    font-weight: bold;
+    /* Secondary: Midnight Blue */
+    color: #283593; 
+    margin-bottom: 20px;
+}
+
+.answer-option {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    cursor: pointer;
+    padding: 12px;
+    /* Accent: Rose Gold border */
+    border: 1px solid #F8BBD0; 
+    border-radius: 8px;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.answer-option:hover {
+    /* Primary Purple highlight on hover */
+    background-color: #6A1B9A1A; 
+    border-color: #6A1B9A;
+    transform: translateY(-2px); 
+}
+
+input[type="radio"] {
+    margin-right: 15px;
+    margin-top: 3px;
+    /* Primary: Royal Purple for accent */
+    accent-color: #6A1B9A; 
+    transform: scale(1.2);
+}
+
+/* --- Control Buttons --- */
+
+#controls {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.control-button, #retake-btn {
+    /* Primary: Royal Purple */
+    background-color: #6A1B9A;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    flex-grow: 1; 
+    margin: 0 5px;
+}
+
+.control-button:hover, #retake-btn:hover {
+    /* Slightly darker purple on hover */
+    background-color: #4A148C;
+    transform: translateY(-1px);
+}
+
+.submit-button {
+    /* Secondary: Midnight Blue for final action */
+    background-color: #283593 !important; 
+}
+.submit-button:hover {
+    /* Slightly darker blue on hover */
+    background-color: #1A237E !important;
+}
+
+
+/* --- Results and CTA Form --- */
+
+#results {
+    margin-top: 20px;
+    padding: 30px;
+    /* Soft Beige background for results section */
+    background-color: #FDF6F0; 
+    /* Rose Gold border */
+    border: 2px solid #F8BBD0; 
+    border-radius: 1
